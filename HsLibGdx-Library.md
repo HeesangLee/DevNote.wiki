@@ -1,12 +1,12 @@
 # HsLibGdxLibrary
 ## GameObject, SpriteGameObj, TextureGameObj and more
 ### Class
-* GameObject implements Renderable, IMotionScale, IGuestureInput
+* GameObject implements Renderable, IMotionScale, IGestureInput
 * SpriteGameObj extends GameObject  
 * TextureGameObj extends GameObject  
 
 ### Interface
-* IGuestureInput
+* IGestureInput
 * Renderable
 * IMotionScale
 	* Motion 
