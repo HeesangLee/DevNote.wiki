@@ -37,3 +37,4 @@ Collision check를 위한 Polygon-or Also Rectangle, Circle 의 setter/getter가
 offset = constant; //body 마다 고유의 offset 를 갖으며, 충돌시에 필요한 정보들 전달
 if(hero.bottom>body.top-offset)
 ```
+_[linkTest](https://github.com/HeesangLee/DevNote/blob/master/ball_walking.svg)_
