@@ -33,5 +33,7 @@ Collision check를 위한 Polygon-or Also Rectangle, Circle 의 setter/getter가
 ### 충돌에 따른 action
 1. Body top에 Hero 가 이
 
-`offset = constant;
-if(hero.bottom>`
+```java
+offset = constant;
+if(hero.bottom>
+```
