@@ -23,4 +23,14 @@
 Collision check를 위한 Polygon-or Also Rectangle, Circle 의 setter/getter가 필요하며 이는 [Intersector](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/math/Intersector.html).overlap method를 이용할 수 있다.
 
 ## No Physics world
+* hero
+* body
 
+### 충돌 체크
+1. Bodies 는 hero 와의 충돌을 체크한다. 
+2. 충돌이 감지되면 hero의 event listener 에 충돌 정보를 전달한다.
+
+### 충돌에 따른 action
+1. Body top에 Hero 가 이
+`offset = constant;
+if(hero.bottom>`
