@@ -1,4 +1,4 @@
-#JUST 시리즈
+# JUST 시리즈
 > * Just Run
 > * Just Climb
 > * Just Shoot
