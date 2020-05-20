@@ -19,6 +19,12 @@
 		* colorG
 		* colorB
 		* transparent
+  * method naming
+    * move, moveX, moveY
+    * rotate, rotateX, rotateY
+    * paint, paintR,paintG,paintB,paintA
+ 
+  > 작명은 힘들어
 ### SpriteGameObject
 Collision check를 위한 Polygon-or Also Rectangle, Circle 의 setter/getter가 필요하며 이는 [Intersector](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/math/Intersector.html).overlap method를 이용할 수 있다.
 
@@ -38,3 +44,4 @@ offset = constant; //body 마다 고유의 offset 를 갖으며, 충돌시에 �
 if(hero.bottom>body.top-offset)
 ```
 _[linkTest](https://github.com/HeesangLee/DevNote/blob/master/ball_walking.svg)_
+
