@@ -21,7 +21,7 @@
 		* transparent
   * method naming
     * move, moveX, moveY
-    * rotate, rotateX, rotateY
+    * rotate
     * paint, paintR,paintG,paintB,paintA
  
   > 작명은 힘들어
