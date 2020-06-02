@@ -1,0 +1,1 @@
+[Obelus Compact](https://www.1001freefonts.com/obelus-compact.font)
